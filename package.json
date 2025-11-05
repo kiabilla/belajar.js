@@ -1,22 +1,23 @@
 {
-  "name": "belajar",
+  "name": "belajarjs",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start":"node server.js"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kiabilla/belajar.js.git"
+    "url": "git+https://github.com/kiabilla/belajarjs.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/kiabilla/belajar.js/issues"
+    "url": "https://github.com/kiabilla3/belajarjs/issues"
   },
-  "homepage": "https://github.com/kiabilla/belajar.js#readme",
+  "homepage": "https://github.com/kiabilla/belajarjs#readme",
   "dependencies": {
     "express": "^5.1.0"
   }
